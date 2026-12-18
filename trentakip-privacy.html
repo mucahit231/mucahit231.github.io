@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gizlilik Politikası — TrenTakip: Başkentray Saatleri</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #1565c0;
+      --border: #e2e8f0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      margin: 0;
+      padding: 24px 16px 48px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+    }
+    h1 {
+      color: var(--accent);
+      margin-top: 0;
+      font-size: 1.75rem;
+    }
+    h2 {
+      font-size: 1.18rem;
+      margin-top: 26px;
+      color: #1e293b;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, li {
+      color: #334155;
+      font-size: 0.98rem;
+    }
+    .badge {
+      display: inline-block;
+      background: #e0f2fe;
+      color: #0369a1;
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .notice {
+      background: #f1f5f9;
+      border-left: 4px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 16px 0;
+    }
+    a {
+      color: var(--accent);
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 36px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <span class="badge">Son Güncelleme: 18 Aralık 2026</span>
+    <h1>Gizlilik Politikası — TrenTakip: Başkentray Saatleri</h1>
+
+    <div class="notice">
+      <strong>Bağımsız Uygulama Beyanı:</strong> <em>TrenTakip: Başkentray Saatleri</em> resmi bir TCDD veya TCDD Taşımacılık A.Ş. uygulaması değildir ve herhangi bir kamu/devlet kurumu ile bağlantısı bulunmamaktadır. Uygulama, yolculara kolaylık sağlamak amacıyla kamuya açık resmi tarife bilgileri (<a href="https://www.tcddtasimacilik.gov.tr" target="_blank" rel="noopener">tcddtasimacilik.gov.tr</a>) referans alınarak geliştirilmiş bağımsız bir rehberdir.
+    </div>
+
+    <h2>1. Genel Bakış ve Veri Toplamama İlkesi</h2>
+    <p>
+      <strong>TrenTakip: Başkentray Saatleri</strong> ("Uygulama"), Mücahit Satıcı tarafından geliştirilmiştir. Uygulamanın temel sefer saatleri hesaplama motoru, favori durakları, alarmları ve ana ekran widget'ları <strong>%100 cihaz üzerinde (çevrimdışı)</strong> çalışır. Geliştiriciye ait herhangi bir uzak sunucu bulunmamaktadır; adınız, e-posta adresiniz, telefon numaranız veya seyahat geçmişiniz tarafımızca toplanmaz, saklanmaz veya aktarılmaz.
+    </p>
+
+    <h2>2. Cihaz İzinleri ve Kullanım Amaçları</h2>
+    <ul>
+      <li><strong>Konum İzni (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>):</strong> Yalnızca kullanıcı ana ekrandaki <em>"En Yakın"</em> butonuna dokunduğunda, cihazın mevcut GPS koordinatı ile uygulama içine gömülü durak koordinatları arasındaki mesafeyi cihaz üzerinde çevrimdışı hesaplamak için kullanılır. Konum veriniz <strong>kesinlikle kaydedilmez, hiçbir sunucuya gönderilmez ve üçüncü taraflarla paylaşılmaz</strong>. Arka planda konum takibi yapılmaz.</li>
+      <li><strong>Bildirim ve Titreşim İzni (<code>POST_NOTIFICATIONS</code> / <code>VIBRATE</code>):</strong> Yalnızca kullanıcının kendi isteğiyle kurduğu tren kalkış hatırlatıcısı veya iniş durağı varış alarmını cihaz üzerinde yerel bildirim olarak göstermek için kullanılır.</li>
+      <li><strong>Yerel Depolama (SharedPreferences):</strong> Seçtiğiniz favori duraklar ve sabah/akşam durak tercihleriniz yalnızca kendi telefonunuzun yerel hafızasında tutulur; uygulamayı sildiğinizde cihazınızdan tamamen silinir.</li>
+    </ul>
+
+    <h2>3. Üçüncü Taraf Hizmetler (Google AdMob)</h2>
+    <p>
+      Uygulamanın ücretsiz sunulabilmesi amacıyla ana ekranda <strong>Google AdMob</strong> (Google Mobile Ads SDK) üzerinden banner reklam gösterilmektedir. İnternet bağlantısı mevcut olduğunda Google AdMob SDK'sı; reklam sunumu, reklam dolandırıcılığını önleme ve performans ölçümü amaçlarıyla cihazın Reklam Kimliği (Advertising ID), IP adresine dayalı yaklaşık konum ve temel uygulama etkileşim/tanı verilerini Google'ın kendi gizlilik politikası kapsamında işleyebilir:
+    </p>
+    <ul>
+      <li>Google Gizlilik Politikası: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></li>
+      <li>Kullanıcılar diledikleri zaman Android cihazlarının <em>Ayarlar &gt; Google &gt; Reklamlar</em> menüsünden Reklam Kimliğini sıfırlayabilir veya silerek kişiselleştirilmiş reklamları devre dışı bırakabilir.</li>
+    </ul>
+
+    <h2>4. Çocukların Gizliliği</h2>
+    <p>
+      Uygulama genel yolcu kitlesine yönelik bir toplu taşıma tarife rehberidir ve 13 yaş altındaki çocuklardan bilerek herhangi bir kişisel veri toplamaz.
+    </p>
+
+    <h2>5. İletişim</h2>
+    <p>
+      Bu Gizlilik Politikası veya uygulama ile ilgili her türlü soru ve talebiniz için bizimle iletişime geçebilirsiniz:<br />
+      <strong>E-posta:</strong> <a href="mailto:mucahitsatici@hotmail.com">mucahitsatici@hotmail.com</a><br />
+      <strong>Geliştirici Sayfası:</strong> <a href="https://mucahit231.github.io/">https://mucahit231.github.io/</a>
+    </p>
+
+    <hr />
+
+    <h1>Privacy Policy (English Summary)</h1>
+    <p>
+      <strong>Disclaimer:</strong> <em>TrenTakip: Başkentray Saatleri</em> is an independent commuter timetable guide and is <strong>not</strong> affiliated with, endorsed by, or an official application of TCDD, TCDD Taşımacılık A.Ş., or any government entity. Publicly available timetable references are sourced from <a href="https://www.tcddtasimacilik.gov.tr" target="_blank" rel="noopener">tcddtasimacilik.gov.tr</a>.
+    </p>
+    <ul>
+      <li><strong>No Personal Data Collection by Developer:</strong> All timetable calculations, favorites, alarms, and home screen widgets run locally on your device. We do not operate backend servers and do not collect, store, or transmit personal data.</li>
+      <li><strong>Location Permission:</strong> Foreground location is accessed strictly on-demand when you tap the <em>"Nearest Station" (En Yakın)</em> button to compute distance locally on your device. Location coordinates never leave your device and are never stored or shared.</li>
+      <li><strong>Advertising (Google AdMob):</strong> The app displays a banner ad via Google AdMob. When online, the Google Mobile Ads SDK may automatically collect Device Advertising ID, coarse IP-based location, and basic diagnostics for ad delivery and fraud prevention in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
+      <li><strong>Contact:</strong> <a href="mailto:mucahitsatici@hotmail.com">mucahitsatici@hotmail.com</a></li>
+    </ul>
+  </div>
+</body>
+</html>
